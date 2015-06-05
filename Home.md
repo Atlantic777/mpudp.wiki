@@ -22,3 +22,8 @@ Possible exception sources:
   - client is dead
 
 (investigate sources of timeouts)
+
+Monitor thread interfaces (watchdogs):
+ - [to user](user_watchdog)
+ - [to workers](worker_watchdog)
+ - [to os](link_watchdog)
