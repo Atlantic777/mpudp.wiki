@@ -41,3 +41,9 @@ When a present interface appears or disappears
 Then it should be added to "present" list
 and if it's up it should be added to opened list.
 ```
+
+```
+When interface is added to the opened list
+Then a worker thread should be spawned
+And added to handlers list.
+```
